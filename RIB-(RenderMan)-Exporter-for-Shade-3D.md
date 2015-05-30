@@ -1,6 +1,8 @@
 ここでは、RIB (RenderMan) Exporter for Shade 3Dを使ってRIBでできる表現についてサンプルを交えて列挙します。
 サンプル自身はShade 3D ver.15.0.1で作成しました。
 
+Shade 3DでのRIB (RenderMan) Exporterプラグインのソース自身は https://github.com/ft-lab/Shade3DPlugins/tree/master/projects/RIBExporter で展開してます。
+
 # マテリアルとして表現できること (ver.1.0.0.2 - )
 
 以下以外は割り当てることができません。
