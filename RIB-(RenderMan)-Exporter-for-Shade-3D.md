@@ -15,6 +15,7 @@
 
 反復/雲のProcedual texture/複数マッピングレイヤの重ね合わせのサンプルです。
 RenderManとしてのパラメータは指定せず、そのままRIB出力してます。
+画像はRenderManでのレンダリング結果になります。
 
 サンプルshd : [mappingTest.shd](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/mappingTest.shd?raw=true)
 
