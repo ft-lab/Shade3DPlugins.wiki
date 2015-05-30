@@ -16,13 +16,13 @@
 反復/雲のProcedual texture/複数マッピングレイヤの重ね合わせのサンプルです。
 RenderManとしてのパラメータは指定せず、そのままRIB出力してます。
 
-サンプルshd : [mappingTest.shd](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/mappingTest.shd)
+サンプルshd : [mappingTest.shd](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/mappingTest.shd?raw=true)
 
 ![rib_mappingTest.jpg](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/images/rib_mappingTest.jpg)
 
 Procedual textureと複数マッピングレイヤの重ね合わせでの汚れ表現のサンプルです。
 
-サンプルshd : [multiTexture.shd](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/multiTexture.shd)
+サンプルshd : [multiTexture.shd](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/multiTexture.shd?raw=true)
 
 ![rib_multiTexture.jpg](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/images/rib_multiTexture.jpg)
 
