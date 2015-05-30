@@ -1,11 +1,12 @@
 ここでは、RIB (RenderMan) Exporter for Shade 3Dを使ってRIBでできる表現についてサンプルを交えて列挙します。
 サンプル自身はShade 3D ver.15.0.1で作成しました。
+なお、本ページではどちらかというとRIBファイルの書き方的な部分にクローズアップして記載予定です。
 
 Shade 3DでのRIB (RenderMan) Exporterプラグインのソース自身は https://github.com/ft-lab/Shade3DPlugins/tree/master/projects/RIBExporter で展開してます。
 
-# マテリアルとして表現できること (ver.1.0.0.2 - )
+# マテリアルとして表現できること (RIB (RenderMan) Exporter ver.1.0.0.2 - )
 
-以下以外は割り当てることができません。
+RIB (RenderMan) Exporterでは、以下以外は割り当てることができません。
 
 * マッピングレイヤでの拡散反射/バンプ/法線マップ/トリム/ボリューム減衰距離のマッピング指定
 * マッピングレイヤでの反復指定
@@ -32,4 +33,4 @@ Procedual textureと複数マッピングレイヤの重ね合わせでの汚れ
 # RIBでのマテリアル表現
 
 RIBに出力したときのマテリアル表現で何ができるのかというのを列挙します。
-Shade 3DよりもRIB寄りの説明になります。
+RISモードでのGIレンダリングを使用するものとします。
