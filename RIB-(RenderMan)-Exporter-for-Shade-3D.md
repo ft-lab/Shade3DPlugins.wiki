@@ -30,7 +30,3 @@ Procedual textureと複数マッピングレイヤの重ね合わせでの汚れ
 
 ![rib_multiTexture.jpg](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/samples/images/rib_multiTexture.jpg)
 
-# RIBでのマテリアル表現
-
-RIBに出力したときのマテリアル表現で何ができるのかというのを列挙します。
-RISモードでのGIレンダリングを使用するものとします。
