@@ -5,7 +5,7 @@ RIB (RenderMan) Exporter for Shade 3Dのバージョン情報です。
 * 面光源のパラメータを調整するダイアログボックス追加
 * ボリューム表現の対応。マッピングレイヤの距離減衰をPxrVolumeのdensityFloatに割り当て。
 * RenderManのマテリアル情報を、マスターサーフェス（形状）側から表面材質側に移動。
-** これにより、shdsfcファイルに表面材質情報とともにRenderMan関連の情報も保持できるようになる。
+これにより、shdsfcファイルに表面材質情報とともにRenderMan関連の情報も保持できるようになる。
 * マッピングレイヤの「スポット」「雲」表現に対応
 * マッピングレイヤの「イメージ」「スポット」「雲」での色反転対応
 * マルチテクスチャに対応 (Diffuse/Normal/Bump/Trim/Volume Distance)
