@@ -1,3 +1,4 @@
+以下に参考のドキュメントを配置しています。
 
 * [ビルド方法](https://github.com/ft-lab/Shade3DPlugins/wiki/%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)
 * [バージョン情報](https://github.com/ft-lab/Shade3DPlugins/wiki/RIB-(RenderMan)-Exporter-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E6%83%85%E5%A0%B1)
