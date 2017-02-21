@@ -3,7 +3,7 @@
 Shade3DでRIBエクスポート時に、「レンダリング」タブの「Denoise」チェックボックスをオンにして出力します。  
 ![RIBエクスポートのDenoiseチェックボックス](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/wiki_images/RIBExporter_denoise_01.png)
 
-Denoise処理は、レンダリング後のフィルタ処理で2段階のコマンドライン操作が必要です。  
+Denoise処理は、レンダリング後+フィルタ処理で2段階のコマンドライン操作が必要です。  
 コマンドラインで、
 > prman xxx.rib
 
