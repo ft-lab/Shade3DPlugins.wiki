@@ -1,6 +1,6 @@
 このDenoiseの出力は、RIB Exporter ver.1.1.0.5以降に使用できます。
 
-Shade3DでRIBエクスポート時に、「レンダリング」タブの「Denoise」チェックボックスをオンにして出力します。
+Shade3DでRIBエクスポート時に、「レンダリング」タブの「Denoise」チェックボックスをオンにして出力します。  
 ![RIBエクスポートのDenoiseチェックボックス](https://github.com/ft-lab/Shade3DPlugins/blob/master/projects/RIBExporter/wiki_images/RIBExporter_denoise_01.png)
 
 Denoise処理は、レンダリング後のフィルタ処理で2段階のコマンドライン操作が必要です。  
